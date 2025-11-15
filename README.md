@@ -1,16 +1,62 @@
-# React + Vite
+##  📌 AI-Powered Brand Tracker — Frontend (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend for the AI-powered real-time Brand Mention & Sentiment Analyzer built for the RapidQuest Hiring Challenge.
 
-Currently, two official plugins are available:
+The UI is modern, animated, responsive, and fully integrated with Socket.IO for live updates while AI generates mentions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+🎨 Stunning Modern UI
 
-## React Compiler
+TailwindCSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Framer Motion animations
 
-## Expanding the ESLint configuration
+Glassmorphism + gradients
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Responsive mobile navbar
+
+Chart.js visualizations
+
+Toast notifications
+
+## ⚡ Real-Time Updates
+
+New mentions stream live
+
+Sentiment/topic updates live
+
+Progress indicator from backend
+
+Spike alerts via toast
+
+## 📊 Visual Insights
+
+Sentiment Breakdown
+
+Top Topics
+
+Spike Detection Page
+
+Mentions Timeline
+
+Real-time feed
+
+## 🔎 Smart AI Features
+
+AI brand suggestions
+
+AI-generated mentions
+
+AI-driven sentiment & topic classification
+
+## 🛠 Tech Stack
+Frontend	Purpose
+React + Vite	Core UI
+TailwindCSS	Styling
+Framer Motion	Animations
+Chart.js	Charts & graphs
+react-hot-toast	Notifications
+Socket.IO Client	Real-time streaming
+Axios	API calls
+
+
