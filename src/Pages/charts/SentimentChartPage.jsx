@@ -13,7 +13,7 @@ import { Card, CardHeader, CardTitle, CardContent } from "../../components/ui/Ca
 
 ChartJS.register(CategoryScale, LinearScale, BarElement, Tooltip, Legend);
 
-const API = import.meta.env.VITE_API_BASE || "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_BASE || "https://brand-tracker-backend-8gpi.onrender.com/api";
 
 export default function SentimentChartPage() {
   const [data, setData] = useState(null);

@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import { Card, CardHeader, CardTitle, CardContent } from "../components/ui/Card";
 import { Bar, Line } from "react-chartjs-2";
-const API = "http://localhost:5000/api";
+const API = "https://brand-tracker-backend-8gpi.onrender.com/api";
 
 export default function BrandsPage() {
   const [brand, setBrand] = useState("Nike");
